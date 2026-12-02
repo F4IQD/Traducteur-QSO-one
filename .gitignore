@@ -1,0 +1,17 @@
+# Clés API (ne jamais partager ni versionner)
+gemini_key.txt
+groq_key.txt
+
+# Réglages personnels (indicatif, périphériques audio)
+traducteur_config.json
+pont_config.json
+
+# Programme compilé (à distribuer à part, par exemple dans une « Release » GitHub)
+*.exe
+
+# Journaux (contiennent les indicatifs et prénoms de vos correspondants)
+journal_QSO_*.txt
+*.log
+
+# Cache Python
+__pycache__/
